@@ -1,0 +1,11 @@
+model,candidate,parameters,validation_mae
+Random forest,0,"{""max_depth"": 4, ""min_samples_leaf"": 3}",1610.6918144531037
+Random forest,1,"{""max_depth"": 4, ""min_samples_leaf"": 10}",1566.7807781597344
+Random forest,2,"{""max_depth"": 8, ""min_samples_leaf"": 3}",1670.158112951732
+Random forest,3,"{""max_depth"": 8, ""min_samples_leaf"": 10}",1587.5328700230336
+Random forest,4,"{""max_depth"": null, ""min_samples_leaf"": 3}",1663.735437982399
+Random forest,5,"{""max_depth"": null, ""min_samples_leaf"": 10}",1586.0936436662432
+Boosted trees,0,"{""l2_regularization"": 0.0, ""max_leaf_nodes"": 7}",1530.0685788880896
+Boosted trees,1,"{""l2_regularization"": 10.0, ""max_leaf_nodes"": 7}",1599.6430928750062
+Boosted trees,2,"{""l2_regularization"": 0.0, ""max_leaf_nodes"": 15}",1515.8660058366793
+Boosted trees,3,"{""l2_regularization"": 10.0, ""max_leaf_nodes"": 15}",1600.3740472993366

@@ -1,0 +1,20 @@
+{
+  "chosen": {
+    "Random forest": {
+      "parameters": {
+        "max_depth": 4,
+        "min_samples_leaf": 10
+      },
+      "validation_mae": 1566.7807781597344
+    },
+    "Boosted trees": {
+      "parameters": {
+        "max_leaf_nodes": 15,
+        "l2_regularization": 0.0
+      },
+      "validation_mae": 1515.8660058366793
+    }
+  },
+  "benchmark_validation_mae": 1090.7912087912089,
+  "selected_on_validation": "Last week"
+}

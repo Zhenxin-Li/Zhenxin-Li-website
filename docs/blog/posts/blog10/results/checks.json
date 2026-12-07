@@ -1,0 +1,12 @@
+{
+  "continuous_daily_source": true,
+  "no_missing_features": true,
+  "test_excluded_from_fitting": true,
+  "test_excluded_from_selection": true,
+  "target_components_excluded": true,
+  "current_weather_excluded": true,
+  "all_predictions_finite_nonnegative": true,
+  "test_has_184_days": true,
+  "lag1_matches_source": true,
+  "mean7_uses_past_only": true
+}

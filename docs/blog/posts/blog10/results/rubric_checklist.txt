@@ -1,0 +1,12 @@
+Blog10 requirements audit
+1. Specific problem: next-day completed bike rentals versus a same-weekday naive forecast; practical operational motivation.
+2. Clear explanation: two tree algorithms, MAE/RMSE, chronological split and forecast origin explained.
+3. Interpretation/takeaway: distinguishes pre-test selected rule from hindsight test winner; makes an explicit model recommendation.
+4. Data/presentation: official UCI source, author attribution, archived readme/ZIP, two readable central figures.
+5. Organization: scripts, raw/processed data, results, figures and a replication README.
+6. Reproducibility: versions/seed, saved grid scores and predictions, numerical prose generated from outputs, independent checks.
+7. At least two ML algorithms: RandomForestRegressor and HistGradientBoostingRegressor; both compared with same-weekday baseline.
+8. Appropriate split/tuning: chronological train/validation/test; tune on validation only; all inputs available before target day.
+9. Out-of-sample metrics: MAE, RMSE, WAPE, bias on identical held-out dates.
+10. Interpretability and model choice: grouped cyclic-shift importance for both algorithms; explicit validation-based default, acknowledging forest's later test advantage.
+No new model settings or feature selection are inferred from the test interpretation. No claim of universal superiority, measured monetary savings or causal weather effects. Actual website/repository publication is a separate final submission step; no commit or push performed.

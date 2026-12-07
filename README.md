@@ -459,3 +459,8 @@ Blog2.5 is **Low P/E Is a Starting Point, Not an Investment Recommendation**. Th
 ## Blog 9 replication
 
 **Better Stock Forecasts, Better Investments?** compares the classroom XGBoost specification, a validation-selected revision and simple benchmarks on held-out 2025 stock data. Includes cached prices, original classroom code, label-purged chronology, transaction-cost backtests and independent numerical checks. See [replication instructions](blog/posts/blog9/README.md).
+
+
+## Blog 10 replication
+
+**How Many Bike Rentals Tomorrow?** compares random forests, boosted trees and a same-weekday rule using chronological validation/test splits and information available before the target day. Includes cached UCI data, all tuning scores, held-out predictions, grouped interpretation and independent numerical checks. See [replication instructions](blog/posts/blog10/README.md).

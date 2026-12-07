@@ -1,0 +1,201 @@
+model,group,shift_days,mae_increase
+Random forest,Recent rentals,7,201.46517632898258
+Random forest,Recent rentals,14,187.20359626077152
+Random forest,Recent rentals,21,192.40442827908578
+Random forest,Recent rentals,28,236.70956872791635
+Random forest,Recent rentals,35,301.0422272618125
+Random forest,Recent rentals,42,315.76373725547387
+Random forest,Recent rentals,49,374.9724617822144
+Random forest,Recent rentals,56,358.17293409874947
+Random forest,Recent rentals,63,407.7775244821569
+Random forest,Recent rentals,70,408.40128107512123
+Random forest,Recent rentals,77,411.312936959775
+Random forest,Recent rentals,84,401.58326012052294
+Random forest,Recent rentals,91,416.2889837554246
+Random forest,Recent rentals,98,398.44434914181534
+Random forest,Recent rentals,105,389.7193064872956
+Random forest,Recent rentals,112,387.9593718984088
+Random forest,Recent rentals,119,387.714297806722
+Random forest,Recent rentals,126,283.19404166300137
+Random forest,Recent rentals,133,271.5337572136775
+Random forest,Recent rentals,140,272.0463035955602
+Random forest,Recent rentals,147,192.74186801226097
+Random forest,Recent rentals,154,163.98209096125743
+Random forest,Recent rentals,161,171.4148130298288
+Random forest,Recent rentals,168,175.6193569668617
+Random forest,Recent rentals,175,93.44928462813482
+Random forest,Calendar,7,-6.431357265641736
+Random forest,Calendar,14,-7.2312921236964485
+Random forest,Calendar,21,-11.855571419072476
+Random forest,Calendar,28,-10.564396987139162
+Random forest,Calendar,35,-8.674311631324827
+Random forest,Calendar,42,-11.608201019140552
+Random forest,Calendar,49,-10.029822658187186
+Random forest,Calendar,56,-12.241392955861784
+Random forest,Calendar,63,-12.148926387584652
+Random forest,Calendar,70,-13.775465897405866
+Random forest,Calendar,77,-1.438285463422062
+Random forest,Calendar,84,8.659985502335303
+Random forest,Calendar,91,22.239042653390243
+Random forest,Calendar,98,32.81851594977957
+Random forest,Calendar,105,40.137041276822174
+Random forest,Calendar,112,48.19345976331533
+Random forest,Calendar,119,59.22785186799888
+Random forest,Calendar,126,55.12445982120107
+Random forest,Calendar,133,54.11672902934606
+Random forest,Calendar,140,52.6394631517644
+Random forest,Calendar,147,48.57139835174462
+Random forest,Calendar,154,41.64612561050103
+Random forest,Calendar,161,35.97759589767611
+Random forest,Calendar,168,25.78880509071473
+Random forest,Calendar,175,15.897609783791495
+Random forest,Previous-day weather,7,24.216763404051335
+Random forest,Previous-day weather,14,13.405586256043762
+Random forest,Previous-day weather,21,11.230260613414657
+Random forest,Previous-day weather,28,27.02396181452218
+Random forest,Previous-day weather,35,20.5080531868648
+Random forest,Previous-day weather,42,20.69724530171402
+Random forest,Previous-day weather,49,19.9513792715411
+Random forest,Previous-day weather,56,10.160002724157948
+Random forest,Previous-day weather,63,9.48798260681383
+Random forest,Previous-day weather,70,18.85855083251863
+Random forest,Previous-day weather,77,5.780452762284085
+Random forest,Previous-day weather,84,6.467674842300994
+Random forest,Previous-day weather,91,2.194449936427418
+Random forest,Previous-day weather,98,-9.342009187734675
+Random forest,Previous-day weather,105,-13.456622374967537
+Random forest,Previous-day weather,112,-7.016392399189044
+Random forest,Previous-day weather,119,-27.141931242580085
+Random forest,Previous-day weather,126,-27.100301744967283
+Random forest,Previous-day weather,133,-17.970590130208848
+Random forest,Previous-day weather,140,-17.311460298633392
+Random forest,Previous-day weather,147,-11.20800404912984
+Random forest,Previous-day weather,154,7.691293312561356
+Random forest,Previous-day weather,161,11.170690105794392
+Random forest,Previous-day weather,168,14.55635295824004
+Random forest,Previous-day weather,175,13.226129044883692
+Random forest,Time trend,7,0.0
+Random forest,Time trend,14,0.0
+Random forest,Time trend,21,0.0
+Random forest,Time trend,28,0.0
+Random forest,Time trend,35,0.0
+Random forest,Time trend,42,0.0
+Random forest,Time trend,49,0.0
+Random forest,Time trend,56,0.0
+Random forest,Time trend,63,0.0
+Random forest,Time trend,70,0.0
+Random forest,Time trend,77,0.0
+Random forest,Time trend,84,0.0
+Random forest,Time trend,91,0.0
+Random forest,Time trend,98,0.0
+Random forest,Time trend,105,0.0
+Random forest,Time trend,112,0.0
+Random forest,Time trend,119,0.0
+Random forest,Time trend,126,0.0
+Random forest,Time trend,133,0.0
+Random forest,Time trend,140,0.0
+Random forest,Time trend,147,0.0
+Random forest,Time trend,154,0.0
+Random forest,Time trend,161,0.0
+Random forest,Time trend,168,0.0
+Random forest,Time trend,175,0.0
+Boosted trees,Recent rentals,7,105.09938553238726
+Boosted trees,Recent rentals,14,122.14684345638761
+Boosted trees,Recent rentals,21,122.3501846310121
+Boosted trees,Recent rentals,28,173.0295151935834
+Boosted trees,Recent rentals,35,207.84198859111666
+Boosted trees,Recent rentals,42,220.7985559055835
+Boosted trees,Recent rentals,49,259.345549002815
+Boosted trees,Recent rentals,56,236.23449972715116
+Boosted trees,Recent rentals,63,235.9326889034635
+Boosted trees,Recent rentals,70,230.4849136340306
+Boosted trees,Recent rentals,77,224.46696152214508
+Boosted trees,Recent rentals,84,218.7994726200318
+Boosted trees,Recent rentals,91,230.3719020436415
+Boosted trees,Recent rentals,98,232.61488965770104
+Boosted trees,Recent rentals,105,201.2407766246272
+Boosted trees,Recent rentals,112,214.703018931639
+Boosted trees,Recent rentals,119,261.1021540520703
+Boosted trees,Recent rentals,126,160.36661720116194
+Boosted trees,Recent rentals,133,157.70960779997722
+Boosted trees,Recent rentals,140,162.32504239854006
+Boosted trees,Recent rentals,147,134.04552637805045
+Boosted trees,Recent rentals,154,139.0724476513385
+Boosted trees,Recent rentals,161,81.679591532112
+Boosted trees,Recent rentals,168,93.33064464528843
+Boosted trees,Recent rentals,175,64.69133335460901
+Boosted trees,Calendar,7,-3.2750139151919484
+Boosted trees,Calendar,14,-0.7656558881762976
+Boosted trees,Calendar,21,-8.909291282501272
+Boosted trees,Calendar,28,-3.6333296071147743
+Boosted trees,Calendar,35,-0.9489311638267282
+Boosted trees,Calendar,42,-4.132667356880347
+Boosted trees,Calendar,49,6.816705416522609
+Boosted trees,Calendar,56,8.454394263997983
+Boosted trees,Calendar,63,17.07558815155835
+Boosted trees,Calendar,70,20.613386664070504
+Boosted trees,Calendar,77,37.45004589253949
+Boosted trees,Calendar,84,54.75633920729547
+Boosted trees,Calendar,91,76.74014919947285
+Boosted trees,Calendar,98,93.31292188420593
+Boosted trees,Calendar,105,109.69487938376164
+Boosted trees,Calendar,112,126.19954490864961
+Boosted trees,Calendar,119,139.3185552319503
+Boosted trees,Calendar,126,133.76508837150232
+Boosted trees,Calendar,133,132.59390149872843
+Boosted trees,Calendar,140,127.37065215348662
+Boosted trees,Calendar,147,119.62643824280917
+Boosted trees,Calendar,154,112.52384907916462
+Boosted trees,Calendar,161,104.17116745416092
+Boosted trees,Calendar,168,92.1712128560514
+Boosted trees,Calendar,175,77.77705524828843
+Boosted trees,Previous-day weather,7,63.11740755263418
+Boosted trees,Previous-day weather,14,74.98278889391145
+Boosted trees,Previous-day weather,21,110.30921718556033
+Boosted trees,Previous-day weather,28,109.91198913213225
+Boosted trees,Previous-day weather,35,88.27353948076097
+Boosted trees,Previous-day weather,42,114.14727548084193
+Boosted trees,Previous-day weather,49,84.6741563077046
+Boosted trees,Previous-day weather,56,38.72098775098971
+Boosted trees,Previous-day weather,63,27.713427195726354
+Boosted trees,Previous-day weather,70,28.826371253363504
+Boosted trees,Previous-day weather,77,-43.88779981005814
+Boosted trees,Previous-day weather,84,-80.95462994572608
+Boosted trees,Previous-day weather,91,-131.7761155764931
+Boosted trees,Previous-day weather,98,-171.04574712760245
+Boosted trees,Previous-day weather,105,-205.6636250435381
+Boosted trees,Previous-day weather,112,-228.16713568473858
+Boosted trees,Previous-day weather,119,-261.4503412047825
+Boosted trees,Previous-day weather,126,-252.23543197522224
+Boosted trees,Previous-day weather,133,-220.32364514068695
+Boosted trees,Previous-day weather,140,-202.80715204472585
+Boosted trees,Previous-day weather,147,-162.09322000637735
+Boosted trees,Previous-day weather,154,-125.17083502641731
+Boosted trees,Previous-day weather,161,-107.91738138550454
+Boosted trees,Previous-day weather,168,-62.73697030945095
+Boosted trees,Previous-day weather,175,-34.127691110559
+Boosted trees,Time trend,7,0.0
+Boosted trees,Time trend,14,0.0
+Boosted trees,Time trend,21,0.0
+Boosted trees,Time trend,28,0.0
+Boosted trees,Time trend,35,0.0
+Boosted trees,Time trend,42,0.0
+Boosted trees,Time trend,49,0.0
+Boosted trees,Time trend,56,0.0
+Boosted trees,Time trend,63,0.0
+Boosted trees,Time trend,70,0.0
+Boosted trees,Time trend,77,0.0
+Boosted trees,Time trend,84,0.0
+Boosted trees,Time trend,91,0.0
+Boosted trees,Time trend,98,0.0
+Boosted trees,Time trend,105,0.0
+Boosted trees,Time trend,112,0.0
+Boosted trees,Time trend,119,0.0
+Boosted trees,Time trend,126,0.0
+Boosted trees,Time trend,133,0.0
+Boosted trees,Time trend,140,0.0
+Boosted trees,Time trend,147,0.0
+Boosted trees,Time trend,154,0.0
+Boosted trees,Time trend,161,0.0
+Boosted trees,Time trend,168,0.0
+Boosted trees,Time trend,175,0.0
