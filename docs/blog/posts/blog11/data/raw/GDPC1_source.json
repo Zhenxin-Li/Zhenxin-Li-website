@@ -1,0 +1,7 @@
+{
+  "series": "GDPC1",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1&cosd=1984-01-01&coed=2007-12-31",
+  "source_page": "https://fred.stlouisfed.org/series/GDPC1",
+  "retrieved_utc": "2026-12-13T19:36:40.038349+00:00",
+  "sha256": "43d26f2e8108ba49aa7eb329cf2ff773efc9e753ea293f5a37a460530e41536c"
+}

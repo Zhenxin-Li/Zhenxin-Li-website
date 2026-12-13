@@ -1,0 +1,414 @@
+{
+  "raw_quarters": 96,
+  "transformed_quarters": 95,
+  "estimation_quarters": 93,
+  "first_estimation_quarter": "1984Q4",
+  "last_estimation_quarter": "2007Q4",
+  "total_retained_draws": 16000,
+  "max_rhat": 1.0003989778281344,
+  "minimum_bulk_ess": 12283.111500873067,
+  "fraction_stable_draws": 0.999625,
+  "scales": [
+    0.4779150675846698,
+    0.15288243155358258,
+    0.5104218005052047
+  ],
+  "responses": [
+    {
+      "variable": "Real GDP",
+      "horizon": 0,
+      "lower95": 0.0,
+      "lower68": 0.0,
+      "median": 0.0,
+      "upper68": 0.0,
+      "upper95": 0.0,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Price level",
+      "horizon": 0,
+      "lower95": 0.0,
+      "lower68": 0.0,
+      "median": 0.0,
+      "upper68": 0.0,
+      "upper95": 0.0,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 0,
+      "lower95": 0.24999999999999997,
+      "lower68": 0.24999999999999997,
+      "median": 0.25,
+      "upper68": 0.25,
+      "upper95": 0.25,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 1,
+      "lower95": -0.026459277658652077,
+      "lower68": -0.015702057006075167,
+      "median": -0.004770295234668752,
+      "upper68": 0.005960576275115553,
+      "upper95": 0.01655698363931242,
+      "probability_negative": 0.674125
+    },
+    {
+      "variable": "Price level",
+      "horizon": 1,
+      "lower95": -0.005568475787019178,
+      "lower68": -0.0021452806879860295,
+      "median": 0.0013228507498755308,
+      "upper68": 0.004809081682628325,
+      "upper95": 0.008219063741073845,
+      "probability_negative": 0.3530625
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 1,
+      "lower95": 0.25522479317028884,
+      "lower68": 0.2717030720499812,
+      "median": 0.288630833451351,
+      "upper68": 0.30487389009533084,
+      "upper95": 0.32071766829286563,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 2,
+      "lower95": -0.043265521293349964,
+      "lower68": -0.026361437333543868,
+      "median": -0.009332665296751865,
+      "upper68": 0.007499605658945288,
+      "upper95": 0.023803427866707,
+      "probability_negative": 0.7114375
+    },
+    {
+      "variable": "Price level",
+      "horizon": 2,
+      "lower95": -0.010246418715289567,
+      "lower68": -0.0034370250733354794,
+      "median": 0.0033949809425051916,
+      "upper68": 0.010275132102567728,
+      "upper95": 0.016912775732483787,
+      "probability_negative": 0.3115
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 2,
+      "lower95": 0.22961506653850997,
+      "lower68": 0.25059260882049417,
+      "median": 0.27421433453549354,
+      "upper68": 0.2989438429145105,
+      "upper95": 0.3253220490814164,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 3,
+      "lower95": -0.06154370851354292,
+      "lower68": -0.03777986323797675,
+      "median": -0.014292801186006718,
+      "upper68": 0.008987668525461527,
+      "upper95": 0.03165392932337823,
+      "probability_negative": 0.7288125
+    },
+    {
+      "variable": "Price level",
+      "horizon": 3,
+      "lower95": -0.015170365606825904,
+      "lower68": -0.0046235346409317195,
+      "median": 0.005956319019536279,
+      "upper68": 0.016392849165991485,
+      "upper95": 0.02681521284274087,
+      "probability_negative": 0.2850625
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 3,
+      "lower95": 0.19950184675693208,
+      "lower68": 0.22256968927314885,
+      "median": 0.24868783484353638,
+      "upper68": 0.2776506432443185,
+      "upper95": 0.30849772195774794,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 4,
+      "lower95": -0.07872058673499822,
+      "lower68": -0.04861112830080066,
+      "median": -0.019008717539382766,
+      "upper68": 0.010416503621846736,
+      "upper95": 0.03986741435833405,
+      "probability_negative": 0.739875
+    },
+    {
+      "variable": "Price level",
+      "horizon": 4,
+      "lower95": -0.020208277363200945,
+      "lower68": -0.0057326282949700935,
+      "median": 0.00883018531154459,
+      "upper68": 0.022798298634610036,
+      "upper95": 0.037051415126437746,
+      "probability_negative": 0.271625
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 4,
+      "lower95": 0.16978215618183515,
+      "lower68": 0.19451526702348046,
+      "median": 0.22292467962873821,
+      "upper68": 0.2541366029347282,
+      "upper95": 0.28892718054911615,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 5,
+      "lower95": -0.0954556780582533,
+      "lower68": -0.05865047923532658,
+      "median": -0.023585874034287496,
+      "upper68": 0.01170764071812146,
+      "upper95": 0.04834423789642152,
+      "probability_negative": 0.7439375
+    },
+    {
+      "variable": "Price level",
+      "horizon": 5,
+      "lower95": -0.025607598242171587,
+      "lower68": -0.006936603731510428,
+      "median": 0.011666291829056485,
+      "upper68": 0.029275109395823846,
+      "upper95": 0.04769795129624082,
+      "probability_negative": 0.2646875
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 5,
+      "lower95": 0.14213465813693335,
+      "lower68": 0.16850680414909247,
+      "median": 0.19887522252504092,
+      "upper68": 0.23254971455768544,
+      "upper95": 0.2709749740503521,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 6,
+      "lower95": -0.11094881054215329,
+      "lower68": -0.06807606427590891,
+      "median": -0.02784024087930715,
+      "upper68": 0.013306340489160788,
+      "upper95": 0.05672345530047846,
+      "probability_negative": 0.747375
+    },
+    {
+      "variable": "Price level",
+      "horizon": 6,
+      "lower95": -0.031176796888425663,
+      "lower68": -0.008242403845842483,
+      "median": 0.014602363638512673,
+      "upper68": 0.03569926501982341,
+      "upper95": 0.057647266397300084,
+      "probability_negative": 0.2624375
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 6,
+      "lower95": 0.11726517450700975,
+      "lower68": 0.14535410157641734,
+      "median": 0.1773859376774709,
+      "upper68": 0.21351198474320596,
+      "upper95": 0.2552436101827988,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 7,
+      "lower95": -0.12461041693320286,
+      "lower68": -0.07667260012057352,
+      "median": -0.031798923632713985,
+      "upper68": 0.01496856784614648,
+      "upper95": 0.06385362977945697,
+      "probability_negative": 0.7506875
+    },
+    {
+      "variable": "Price level",
+      "horizon": 7,
+      "lower95": -0.0364595515841952,
+      "lower68": -0.009523273046610378,
+      "median": 0.017258001906618574,
+      "upper68": 0.04196450631883489,
+      "upper95": 0.06756719701342971,
+      "probability_negative": 0.2596875
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 7,
+      "lower95": 0.09604939610580548,
+      "lower68": 0.12487875319084989,
+      "median": 0.15798192112773524,
+      "upper68": 0.1965219012000524,
+      "upper95": 0.240520654240508,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 8,
+      "lower95": -0.1368692610036566,
+      "lower68": -0.08472912201097356,
+      "median": -0.03523856263863541,
+      "upper68": 0.016417517790477527,
+      "upper95": 0.07154577322922433,
+      "probability_negative": 0.7515625
+    },
+    {
+      "variable": "Price level",
+      "horizon": 8,
+      "lower95": -0.04181649492096643,
+      "lower68": -0.010874927495987247,
+      "median": 0.0197453423064455,
+      "upper68": 0.047976467802462466,
+      "upper95": 0.07753175662654012,
+      "probability_negative": 0.2589375
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 8,
+      "lower95": 0.07729378238182545,
+      "lower68": 0.10693978755701634,
+      "median": 0.1408822115649478,
+      "upper68": 0.18102296766970274,
+      "upper95": 0.22785366339948512,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 9,
+      "lower95": -0.14878438314377213,
+      "lower68": -0.09191001526136812,
+      "median": -0.03857402590665403,
+      "upper68": 0.01784947397036224,
+      "upper95": 0.07919113162165417,
+      "probability_negative": 0.7528125
+    },
+    {
+      "variable": "Price level",
+      "horizon": 9,
+      "lower95": -0.047298324808717984,
+      "lower68": -0.011997984281311503,
+      "median": 0.021878088659803757,
+      "upper68": 0.0535745622965934,
+      "upper95": 0.08676213219998136,
+      "probability_negative": 0.2575
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 9,
+      "lower95": 0.06184403423199454,
+      "lower68": 0.09141986371260712,
+      "median": 0.1255962652162216,
+      "upper68": 0.1670605793340931,
+      "upper95": 0.2163484069461597,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 10,
+      "lower95": -0.15896058330050483,
+      "lower68": -0.09838186942859689,
+      "median": -0.0414454758540653,
+      "upper68": 0.018975619969355092,
+      "upper95": 0.08549582519351559,
+      "probability_negative": 0.7534375
+    },
+    {
+      "variable": "Price level",
+      "horizon": 10,
+      "lower95": -0.05247984945127423,
+      "lower68": -0.013089729346576602,
+      "median": 0.02410356234777109,
+      "upper68": 0.05878731123711522,
+      "upper95": 0.0960178206323946,
+      "probability_negative": 0.257625
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 10,
+      "lower95": 0.04942835755147034,
+      "lower68": 0.07802427280001453,
+      "median": 0.11210294454798042,
+      "upper68": 0.15447503782260316,
+      "upper95": 0.2065052523930525,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 11,
+      "lower95": -0.16863861422966733,
+      "lower68": -0.10434979737258433,
+      "median": -0.04407614826929359,
+      "upper68": 0.020061105292695485,
+      "upper95": 0.09153241363004762,
+      "probability_negative": 0.7543125
+    },
+    {
+      "variable": "Price level",
+      "horizon": 11,
+      "lower95": -0.05684706371637234,
+      "lower68": -0.01407882994294117,
+      "median": 0.025918910482307152,
+      "upper68": 0.0638956495966098,
+      "upper95": 0.10453269550068524,
+      "probability_negative": 0.2566875
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 11,
+      "lower95": 0.039371242448536396,
+      "lower68": 0.06660091227293276,
+      "median": 0.09992786344913676,
+      "upper68": 0.14294962341493292,
+      "upper95": 0.19617116904655185,
+      "probability_negative": 0.0
+    },
+    {
+      "variable": "Real GDP",
+      "horizon": 12,
+      "lower95": -0.17732778713606184,
+      "lower68": -0.10942281291735488,
+      "median": -0.046197380492733,
+      "upper68": 0.02122399310399017,
+      "upper95": 0.09726149956306664,
+      "probability_negative": 0.7543125
+    },
+    {
+      "variable": "Price level",
+      "horizon": 12,
+      "lower95": -0.06122799969268527,
+      "lower68": -0.014921510035217593,
+      "median": 0.027598597344074924,
+      "upper68": 0.0684790351177367,
+      "upper95": 0.11286356045435753,
+      "probability_negative": 0.257375
+    },
+    {
+      "variable": "Policy rate",
+      "horizon": 12,
+      "lower95": 0.031054631346284237,
+      "lower68": 0.05663267415708392,
+      "median": 0.08928231619153612,
+      "upper68": 0.1322478872153087,
+      "upper95": 0.18637442188670694,
+      "probability_negative": 0.000375
+    }
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "matplotlib": "3.10.7"
+  }
+}

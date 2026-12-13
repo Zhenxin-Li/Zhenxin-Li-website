@@ -1,0 +1,23 @@
+[
+  {
+    "series": "GDPC1",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1&cosd=1984-01-01&coed=2007-12-31",
+    "source_page": "https://fred.stlouisfed.org/series/GDPC1",
+    "retrieved_utc": "2026-12-13T19:36:40.038349+00:00",
+    "sha256": "43d26f2e8108ba49aa7eb329cf2ff773efc9e753ea293f5a37a460530e41536c"
+  },
+  {
+    "series": "GDPDEF",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPDEF&cosd=1984-01-01&coed=2007-12-31",
+    "source_page": "https://fred.stlouisfed.org/series/GDPDEF",
+    "retrieved_utc": "2026-12-13T19:36:50.075560+00:00",
+    "sha256": "06621c6dc8521b899c47121945440c525f139b41e54faf4699233d9049b442f4"
+  },
+  {
+    "series": "FEDFUNDS",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS&cosd=1984-01-01&coed=2007-12-31",
+    "source_page": "https://fred.stlouisfed.org/series/FEDFUNDS",
+    "retrieved_utc": "2026-12-13T19:37:00.210622+00:00",
+    "sha256": "591587386e191f8c7ec3b92ee101af68a29bf2b1d1b80828c6295c9aef05e29a"
+  }
+]

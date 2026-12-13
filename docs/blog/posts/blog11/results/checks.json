@@ -1,0 +1,9 @@
+{
+  "complete_quarters": true,
+  "monetary_impact_exact": true,
+  "zero_output_price_impact_imposed": true,
+  "positive_covariance_draws": true,
+  "finite_response_draws": true,
+  "rhat_below_1_01": true,
+  "bulk_ess_above_400": true
+}

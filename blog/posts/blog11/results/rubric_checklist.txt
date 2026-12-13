@@ -1,0 +1,12 @@
+Blog11 rubric audit
+1. Concrete question: output and price responses to an unexpected 25-basis-point policy-rate innovation.
+2. Clear explanation: explains variables, reduced-form surprises, recursive restrictions, priors, likelihood, posterior and Gibbs sampling for readers with basic economics/statistics.
+3. Interpretation/takeaway: reads posterior signs and intervals, reports ordering sensitivity, and draws a supported lesson about assumptions and uncertainty.
+4. Sources/presentation: cached official FRED data, explicit transformations and two labeled figures.
+5. Organization: scripts, raw/processed data, complete posterior/results, figures and replication README.
+6. Reproducibility: deterministic seeds, saved prior and likelihood inputs, every chain retained, generated article values and independent checks.
+7. Variables/question and identification: three U.S. macro variables; explains why reduced-form covariance cannot label structural shocks.
+8. Assumptions/Bayes/MCMC: full recursive ordering, independent normal/inverse-Wishart priors, Gaussian likelihood and genuine two-block Gibbs sampler.
+9. Estimation/diagnostics: four overdispersed covariance initializations, warmup, all coefficient/covariance/log-posterior diagnostics, rank-normalized R-hat and bulk ESS, trace plot.
+10. Posterior IRFs: normalized monetary shock, cumulated GDP/price level responses, pointwise credible intervals and economic interpretation; rate-first ordering sensitivity saved and discussed.
+No result is imposed to match an expected negative response. No stability-based draw filtering. Local delivery does not publish the post: no Git commit or push performed.

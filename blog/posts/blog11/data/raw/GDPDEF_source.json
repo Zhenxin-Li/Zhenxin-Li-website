@@ -1,0 +1,7 @@
+{
+  "series": "GDPDEF",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPDEF&cosd=1984-01-01&coed=2007-12-31",
+  "source_page": "https://fred.stlouisfed.org/series/GDPDEF",
+  "retrieved_utc": "2026-12-13T19:36:50.075560+00:00",
+  "sha256": "06621c6dc8521b899c47121945440c525f139b41e54faf4699233d9049b442f4"
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "1984Q1\u20132007Q4",
+  "variables": [
+    "100*quarterly log real-GDP change",
+    "100*quarterly log GDP-deflator change",
+    "quarterly mean monthly FEDFUNDS, percent"
+  ],
+  "lags": 2,
+  "likelihood": "Gaussian homoskedastic VAR conditional on initial two transformed observations",
+  "prior": "independent Normal coefficients and inverse-Wishart covariance",
+  "own_rate_lag1_prior_mean": 0.8,
+  "other_coefficient_prior_means": 0,
+  "tightness": 0.2,
+  "cross_factor": 0.5,
+  "lag_sd_decay": "1/lag",
+  "covariance_prior_df": 5,
+  "warmup_per_chain": 2000,
+  "draws_per_chain": 4000,
+  "chains": 4,
+  "seed": 20261213,
+  "identification_order": [
+    "output_growth",
+    "price_inflation",
+    "rate"
+  ],
+  "shock_percent_points": 0.25,
+  "horizon_quarters": 12,
+  "stable_draw_filter": false
+}
