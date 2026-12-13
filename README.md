@@ -453,9 +453,6 @@ quarto render blog/posts/blog7/index.qmd
 
 Rendering reads saved results and does not download data or execute Python. Include the complete source post folder, public raw snapshots and manifest, processed data, code, README, plot, diagnostics, and updated `docs/blog/posts/blog7/` and `docs/blog/index.html` in Git. Submit the article URL above plus the repository URL. `results/interaction_checks.txt` documents numerical and control-logic tests and the remaining browser visual-verification limitation. This housing article replaces the earlier life-expectancy topic.
 
-## Blog 2.5 alternative
-
-Blog2.5 is **Low P/E Is a Starting Point, Not an Investment Recommendation**. This separate Berkshire bank-holdings case compares the two lowest entry-price/FY2023-EPS positions with a bank ETF over August 2024–August 2025. It is an illustrative historical outcome, not proof of a repeatable strategy. See [replication instructions](blog/posts/blog2.5/README.md). Run `quarto render blog/posts/blog2.5/index.qmd`. URL: https://zhenxin-li.github.io/Zhenxin-Li-website/blog/posts/blog2.5/ .
 
 ## Blog 8 replication
 
@@ -473,3 +470,8 @@ Blog2.5 is **Low P/E Is a Starting Point, Not an Investment Recommendation**. Th
 ## Blog 10 replication
 
 **How Many Bike Rentals Tomorrow?** compares random forests, boosted trees and a same-weekday rule using chronological validation/test splits and information available before the target day. Includes cached UCI data, all tuning scores, held-out predictions, grouped interpretation and independent numerical checks. See [replication instructions](blog/posts/blog10/README.md).
+
+
+## Blog 11 replication
+
+**What Follows an Unexpected Rate Hike?** estimates a Bayesian recursive SVAR of U.S. output, prices and the federal funds rate. Includes cached FRED data, independent-normal/inverse-Wishart priors, a four-chain Gibbs sampler, R-hat/ESS diagnostics, posterior impulse responses and ordering sensitivity. See [replication instructions](blog/posts/blog11/README.md).
