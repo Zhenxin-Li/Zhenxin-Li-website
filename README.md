@@ -104,6 +104,15 @@ mywebsite/
 │       │   ├── figures/
 │       │   ├── results/
 │       │   └── scripts/
+│       │
+│       ├── blog11/
+│       │   ├── index.qmd
+│       │   ├── README.md
+│       │   ├── requirements.txt
+│       │   ├── data/
+│       │   ├── figures/
+│       │   ├── results/
+│       │   └── scripts/
 ├── data/
 ├── docs/
 ├── files/
