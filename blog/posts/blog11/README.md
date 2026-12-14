@@ -118,3 +118,8 @@ For each variable/horizon we save the posterior median, 68% and 95% equal-tail i
 The independent verifier checks source hashes and quarterly aggregation, log transformations, lag alignment, positive covariance, shock normalization, imposed impact zeros, cumulation, every saved quantile/sign probability, full parameter diagnostics and agreement with a companion-matrix response calculation. It also checks inverse-Wishart draws against known matrix moments, including off-diagonal terms. For the actual Gibbs sampler, a scalar special case is compared against a posterior obtained by analytically integrating its covariance and independently evaluating a one-dimensional numerical integral. These checks go beyond merely rerunning the same formula.
 
 The published blog URL and corresponding GitHub source repository must both be submitted for the course. Local rendering alone does not publish the page or determine its grade; no script automatically commits or pushes.
+
+
+## PDF edition
+
+`python scripts/export_pdf.py` exports the generated article and the same two figures to `blog11.pdf`. It uses ReportLab with Arial when available and Helvetica otherwise. The PDF uses the complete model name, with no SVAR/VAR abbreviation in its article text. The three pages were rendered and visually inspected.

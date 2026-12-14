@@ -1,10 +1,11 @@
 ---
 title: "What Follows an Unexpected Rate Hike?"
-subtitle: "Output, prices and uncertainty in a Bayesian structural VAR"
+subtitle: "Output, prices and uncertainty in a Bayesian structural vector autoregression"
 author: "Zhenxin Li"
 date: "2026-12-13"
 categories: [bayesian-econometrics, macroeconomics]
 resources:
+  - blog11.pdf
   - README.md
   - requirements.txt
   - scripts/*
@@ -19,13 +20,13 @@ format:
     toc: false
 ---
 
-**How do U.S. output and prices respond to an unexpected quarter-percentage-point increase in the federal funds rate?** Interest rates can rise because policymakers are responding to a strong economy or rising prices. To estimate the effects of monetary tightening, we need to separate that response from a policy surprise. I use a Bayesian structural vector autoregression, or SVAR, to make this distinction and trace the resulting uncertainty.
+**How do U.S. output and prices respond to an unexpected quarter-percentage-point increase in the federal funds rate?** Interest rates can rise because policymakers are responding to a strong economy or rising prices. To estimate the effects of monetary tightening, we need to separate that response from a policy surprise. I use a Bayesian structural vector autoregression to distinguish policy surprises from policy responses and trace their effects on output and prices.
 
 ## Separate a policy surprise from a policy response
 
 The data are quarterly [real GDP](https://fred.stlouisfed.org/series/GDPC1), the [GDP price deflator](https://fred.stlouisfed.org/series/GDPDEF), and the [effective federal funds rate](https://fred.stlouisfed.org/series/FEDFUNDS) from **1984–2007**. GDP measures real production; the deflator measures the prices of domestically produced output. I average monthly interest rates within each quarter and model quarterly log growth in GDP and prices alongside the rate in percent.
 
-A two-lag VAR predicts each variable from two quarters of all three variables. Its residuals are surprises relative to those predictions, but they can move together. Their covariance alone cannot reveal which movements arose from monetary policy rather than other shocks.
+A vector autoregression with two lags predicts each variable from two quarters of all three variables. Its residuals are surprises relative to those predictions, but they can move together. Their covariance alone cannot reveal which movements arose from monetary policy rather than other shocks.
 
 I identify the shocks recursively, ordering **output, prices, then the interest rate**. Within a quarter, output does not respond to price or rate shocks, prices may respond to output shocks, and the rate may respond to both. The monetary shock is the remaining rate surprise after accounting for contemporaneous output and price surprises. The [Dallas Fed illustrates this recursive identification](https://www.dallasfed.org/~/media/documents/research/er/1994/er9404b.pdf). The zero immediate output and price responses are assumptions, not discoveries in the data.
 
