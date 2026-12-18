@@ -20,7 +20,7 @@ format:
     toc: false
 ---
 
-**How do U.S. output and prices respond to an unexpected quarter-percentage-point increase in the federal funds rate?** Interest rates can rise because policymakers are responding to a strong economy or rising prices. To estimate the effects of monetary tightening, we need to separate that response from a policy surprise. I use a Bayesian structural vector autoregression to distinguish policy surprises from policy responses and trace their effects on output and prices.
+**How do U.S. output and prices respond to an unexpected quarter-percentage-point increase in the federal funds rate?** Interest rates can rise because policymakers are responding to a strong economy or rising prices. To estimate the effects of monetary tightening, we need to separate that response from a policy surprise. I estimate these responses with a Bayesian structural vector autoregression.
 
 ## Separate a policy surprise from a policy response
 
@@ -28,11 +28,11 @@ The data are quarterly [real GDP](https://fred.stlouisfed.org/series/GDPC1), the
 
 A vector autoregression with two lags predicts each variable from two quarters of all three variables. Its residuals are surprises relative to those predictions, but they can move together. Their covariance alone cannot reveal which movements arose from monetary policy rather than other shocks.
 
-I identify the shocks recursively, ordering **output, prices, then the interest rate**. Within a quarter, output does not respond to price or rate shocks, prices may respond to output shocks, and the rate may respond to both. The monetary shock is the remaining rate surprise after accounting for contemporaneous output and price surprises. The [Dallas Fed illustrates this recursive identification](https://www.dallasfed.org/~/media/documents/research/er/1994/er9404b.pdf). The zero immediate output and price responses are assumptions, not discoveries in the data.
+I identify the shocks recursively, ordering **output, prices, then the interest rate**. The timing assumption is that production and prices adjust more slowly within a quarter than the policy rate. Output does not respond to price or rate shocks within that quarter, prices may respond to output shocks, and the rate may respond to both. The monetary shock is the remaining rate surprise after accounting for contemporaneous output and price surprises. The [Dallas Fed illustrates this recursive identification](https://www.dallasfed.org/~/media/documents/research/er/1994/er9404b.pdf). The zero immediate output and price responses are imposed by this timing assumption.
 
 ## Estimate a distribution, not one response
 
-After transformations and lags, **93 quarters** inform 21 regression coefficients. A Gaussian **likelihood** assesses how well coefficients and residual covariance explain the observations. Normal shrinkage **priors** favor small lag effects, with a persistent-rate exception; a separate covariance prior allows correlated surprises. Combining likelihood and prior produces the **posterior**, a distribution over plausible parameter values.
+After transformations and lags, **93 quarters** inform 21 regression coefficients. A Gaussian **likelihood** assesses how well coefficients and residual covariance explain the observations. Normal shrinkage **priors** center lag coefficients at zero, except the rate's own first lag, centered at 0.8 to allow persistence. A separate covariance prior allows correlated residuals. Combining likelihood and prior produces the **posterior**, a distribution over plausible parameter values.
 
 Coefficient uncertainty depends on the covariance, while covariance uncertainty depends on the fitted coefficients. I use **Gibbs sampling**, alternating draws from these two conditional distributions, to explore their joint posterior without integrating over every parameter combination. Four independently initialized chains each discard 2,000 iterations and retain 4,000, giving **16,000 draws**.
 
@@ -50,10 +50,10 @@ After eight quarters, the median GDP response is **-0.035%**, with a 95% credibl
 
 The price-level median is **+0.020%**, with an interval of **-0.042% to 0.078%**. This model does not give a clear negative price response. The rate remains above baseline: its median deviation after twelve quarters is **0.089 percentage points**. Shading represents 95% posterior intervals separately at each horizon, conditional on the model and priors.
 
-Identification matters as well: placing the rate first instead changes the eight-quarter GDP median to **+0.034%**. That ordering defines a different monetary shock by allowing immediate output and price responses; its full results are saved in the replication files.
+Placing the rate first changes the eight-quarter GDP median to **+0.034%**, with a 95% credible interval from **-0.095% to 0.177%**. That ordering defines a different monetary shock by allowing immediate output and price responses.
 
 ## Takeaway
 
-Under the main ordering, the posterior favors a small output decline after a rate surprise, while the price response remains uncertain. Changing the ordering changes the estimated response, and well-mixed chains do not remove that dependence. For readers interpreting monetary-policy estimates, both the identifying assumptions and uncertainty bands matter: the median response alone gives an incomplete answer.
+Under the main timing assumptions, the median response puts GDP **0.035% below its no-shock path after two years**, while the price response could be positive or negative. At that horizon, both 95% credible intervals cross zero. Allowing output and prices to respond immediately to the rate shock changes the GDP median to positive, but its interval also crosses zero. The estimated effects therefore remain uncertain, and their interpretation depends on the assumed timing of economic responses.
 
 [Code, data, priors and replication instructions](README.md) · [Source repository](https://github.com/zhenxin-li/Zhenxin-Li-website)
